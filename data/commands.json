@@ -1,0 +1,88 @@
+{
+  "commands": [
+    {
+      "id": 1,
+      "verb": "найди",
+      "category": "search",
+      "description": "Поиск информации в базе знаний",
+      "examples": ["найди графы", "найди информацию о нейросетях"],
+      "synonyms": ["ищи", "поиск", "найти"]
+    },
+    {
+      "id": 2,
+      "verb": "создай",
+      "category": "generation",
+      "description": "Генерация кода или модулей",
+      "examples": ["создай модуль для графов", "создай нейросеть"],
+      "synonyms": ["сгенерируй", "сделай", "построй"]
+    },
+    {
+      "id": 3,
+      "verb": "анализируй",
+      "category": "analysis",
+      "description": "Анализ архитектуры и кода",
+      "examples": ["анализируй проект", "анализируй архитектуру"],
+      "synonyms": ["проанализируй", "исследуй", "проверь"]
+    },
+    {
+      "id": 4,
+      "verb": "статистика",
+      "category": "system",
+      "description": "Показывает статистику системы",
+      "examples": ["статистика", "статистика базы"],
+      "synonyms": ["статус", "инфо", "info"]
+    },
+    {
+      "id": 5,
+      "verb": "помощь",
+      "category": "system",
+      "description": "Показывает справку",
+      "examples": ["помощь", "help", "команды"],
+      "synonyms": ["хелп", "help", "справка"]
+    },
+    {
+      "id": 6,
+      "verb": "открой",
+      "category": "file",
+      "description": "Открывает файл или папку",
+      "examples": ["открой файл", "открой папку C:/Users"],
+      "synonyms": ["открыть", "запусти", "open"]
+    },
+    {
+      "id": 7,
+      "verb": "удали",
+      "category": "file",
+      "description": "Удаляет файл",
+      "examples": ["удали файл temp.txt"],
+      "synonyms": ["удалить", "стереть", "delete"]
+    },
+    {
+      "id": 8,
+      "verb": "копируй",
+      "category": "file",
+      "description": "Копирует файлы",
+      "examples": ["копируй file1.txt file2.txt"],
+      "synonyms": ["скопируй", "copy", "копировать"]
+    },
+    {
+      "id": 9,
+      "verb": "список",
+      "category": "file",
+      "description": "Показывает содержимое папки",
+      "examples": ["список C:/Users"],
+      "synonyms": ["ls", "dir", "перечисли"]
+    },
+    {
+      "id": 10,
+      "verb": "посчитай",
+      "category": "math",
+      "description": "Выполняет вычисления",
+      "examples": ["посчитай 2+2", "посчитай 25*4"],
+      "synonyms": ["вычисли", "calculate", "посчитать"]
+    }
+  ],
+  "categories": [
+    "search", "generation", "analysis", "system", "file", "math"
+  ],
+  "version": "1.0"
+}
