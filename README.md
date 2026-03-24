@@ -1,4 +1,4 @@
-﻿# 🤖 Jarvis Cognitive Engine
+# 🤖 Jarvis Cognitive Engine
 
 ## Что это такое?
 
